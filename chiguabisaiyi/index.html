@@ -1,0 +1,555 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>吃瓜比赛_夏日吃瓜大赛报名_西瓜大赛活动方案</title>
+<meta name="description" content="吃瓜比赛官方网站，提供2027夏日吃瓜大赛报名、西瓜大赛活动方案、吃瓜比拼规则与现场攻略，一站式了解赛事日程与观赛安排。">
+<meta name="keywords" content="吃瓜比赛,夏日吃瓜大赛,西瓜大赛,吃瓜比拼">
+<meta name="theme-color" content="#1f7a5a">
+<link rel="canonical" href="https://www.chiguabisai.example/">
+<style>
+:root{
+  --primary:#1f7a5a;
+  --primary-dark:#14543e;
+  --primary-light:#3fa87e;
+  --accent:#e8623f;
+  --accent-soft:#fdf1ec;
+  --ink:#1b2521;
+  --ink-2:#43514b;
+  --muted:#6c7c75;
+  --line:#dbe6e1;
+  --bg:#f4f9f6;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(20,84,62,.10);
+  --maxw:1140px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary-dark);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.container{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.25rem}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--primary);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip-link:focus{left:.5rem;top:.5rem}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,249,246,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 1.25rem;max-width:var(--maxw);margin:0 auto}
+.logo{font-size:1.18rem;font-weight:800;letter-spacing:.14em;color:var(--primary-dark);display:flex;align-items:center;gap:.5rem}
+.logo-mark{
+  width:1.9rem;height:1.9rem;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#6ed49c,#1f7a5a 70%);
+  position:relative;flex:0 0 auto;
+}
+.logo-mark::after{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(circle at 22% 30%,rgba(20,84,62,.5) 1.5px,transparent 2px),
+    radial-gradient(circle at 70% 42%,rgba(20,84,62,.5) 1.5px,transparent 2px),
+    radial-gradient(circle at 46% 72%,rgba(20,84,62,.5) 1.5px,transparent 2px);
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--primary-dark);
+  font-size:1.3rem;line-height:1;padding:.4rem .7rem;border-radius:10px;cursor:pointer;
+}
+.site-nav ul{display:flex;gap:1.35rem;list-style:none;margin:0;padding:0}
+.site-nav a{font-size:.94rem;font-weight:600;color:var(--ink-2);padding:.35rem 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.site-nav a:hover,.site-nav a.is-active{color:var(--primary-dark);border-bottom-color:var(--primary-light)}
+
+/* 通用区段 */
+.section{padding:3.4rem 0}
+.section-head{max-width:47rem;margin-bottom:1.8rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;font-weight:700;
+  color:var(--primary);background:#e6f4ee;padding:.28rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+h1{font-size:clamp(1.7rem,4.2vw,2.6rem);line-height:1.3;margin:0 0 .8rem;letter-spacing:.02em}
+h2{font-size:clamp(1.35rem,2.8vw,1.85rem);line-height:1.4;margin:0 0 .6rem;color:var(--primary-dark)}
+h3{font-size:1.06rem;margin:0 0 .45rem;color:var(--ink)}
+p{margin:0 0 .9rem;color:var(--ink-2)}
+.lead{font-size:1.06rem;color:var(--ink-2)}
+
+/* Hero */
+.hero{
+  background:linear-gradient(160deg,#eaf6f0 0%,#f4f9f6 45%,#fdf3ee 100%);
+  padding:3.2rem 0 2.6rem;border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.4rem 0 1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.8rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 18px rgba(31,122,90,.28)}
+.btn-primary:hover{background:var(--primary-dark);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--primary-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--primary-light);color:var(--primary-dark);transform:translateY(-2px)}
+.hero-figure{position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.94);
+  border-radius:12px;padding:.6rem .9rem;font-size:.82rem;font-weight:700;color:var(--primary-dark);
+  box-shadow:0 4px 14px rgba(0,0,0,.12);
+}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;border-top:1px dashed var(--line);padding-top:1.3rem}
+.stat b{display:block;font-size:1.45rem;color:var(--primary-dark);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--muted)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c4ded3}
+.card-tag{font-size:.74rem;font-weight:700;color:var(--accent);letter-spacing:.08em}
+.card h3{margin-top:.4rem}
+.card p{font-size:.93rem;margin-bottom:.6rem}
+.card-meta{font-size:.8rem;color:var(--muted);display:flex;gap:.9rem;flex-wrap:wrap}
+
+/* 赛事日程 */
+.schedule{display:grid;gap:1rem}
+.event{
+  display:grid;grid-template-columns:7.5rem 1fr auto;gap:1.2rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.3rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.event:hover{border-color:var(--primary-light);box-shadow:var(--shadow)}
+.event-date{font-weight:800;color:var(--primary-dark);font-size:1.05rem}
+.event-info h3{margin-bottom:.2rem;font-size:1.02rem}
+.event-info p{margin:0;font-size:.9rem}
+.status{
+  font-size:.76rem;font-weight:700;padding:.3rem .75rem;border-radius:999px;white-space:nowrap;
+}
+.status-open{background:#e3f5ec;color:var(--primary-dark)}
+.status-soon{background:var(--accent-soft);color:var(--accent)}
+
+/* 规则 / FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-family:inherit;font-size:.98rem;font-weight:700;
+  color:var(--ink);padding:1rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--primary-dark);background:#f7fbf9}
+.faq-q .chev{transition:transform .25s;color:var(--primary);font-size:1.1rem;flex:0 0 auto}
+.faq-item.open .chev{transform:rotate(180deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;font-size:.93rem;color:var(--ink-2)}
+.faq-item.open .faq-a{display:block}
+
+/* 提示条 */
+.notice{
+  background:linear-gradient(120deg,#e6f4ee,#f2fbf6);border:1px solid #cbe5d9;border-radius:var(--radius);
+  padding:1.3rem 1.5rem;display:flex;gap:1rem;align-items:flex-start;
+}
+.notice strong{color:var(--primary-dark)}
+.notice p{margin:0;font-size:.94rem}
+
+/* 评论区 */
+.comment{padding:1.1rem 0;border-bottom:1px dashed var(--line)}
+.comment:last-child{border-bottom:none}
+.comment p{margin:0 0 .5rem;font-size:.94rem}
+.comment-foot{display:flex;gap:.9rem;align-items:center;font-size:.82rem;color:var(--muted)}
+.like-btn{background:none;border:none;cursor:pointer;font-family:inherit;font-size:.82rem;color:var(--muted);padding:.2rem .1rem;transition:color .2s}
+.like-btn:hover{color:var(--accent)}
+.like-btn.liked{color:var(--accent);font-weight:700}
+
+/* 页脚 */
+.site-footer{background:var(--primary-dark);color:#d7ece3;padding:2.8rem 0 1.6rem;margin-top:2.4rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.6rem}
+.site-footer a{color:#a9d6c3}
+.site-footer a:hover{color:#fff}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:2rem}
+.site-footer p{color:#b9dbce;font-size:.88rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.16);margin-top:2rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#9dc4b6}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--primary);color:#fff;border:none;cursor:pointer;font-size:1.15rem;
+  box-shadow:0 6px 18px rgba(20,84,62,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--primary-dark);transform:translateY(-3px)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{order:-1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;box-shadow:0 12px 24px rgba(20,84,62,.12);
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:0;padding:.4rem 1.25rem 1rem}
+  .site-nav a{display:block;padding:.75rem 0;border-bottom:1px solid var(--line);font-size:1rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .event{grid-template-columns:1fr;gap:.6rem;align-items:flex-start}
+  .status{justify-self:start}
+  .footer-grid{grid-template-columns:1fr}
+  .section{padding:2.4rem 0}
+  .hero{padding:2.2rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top"><span class="logo-mark" aria-hidden="true"></span>吃瓜比赛</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开或收起导航">☰</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#events">赛事日程</a></li>
+        <li><a href="#rules">比拼规则</a></li>
+        <li><a href="#highlights">精彩瞬间</a></li>
+        <li><a href="#voices">选手声音</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">2027 夏季赛事开放</span>
+        <h1>吃瓜比赛：一场属于夏天的西瓜大赛</h1>
+        <p class="lead">吃瓜比赛把家庭聚会、社区节日与农事体验串成一场清爽的夏日赛事。这里既有讲究速度的吃瓜比拼，也有看重挑瓜眼力的品鉴环节，让每一位报名者都能在西瓜大赛现场找到自己的节奏。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#events">查看赛事日程</a>
+          <a class="btn btn-ghost" href="#rules">了解比拼规则</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>12 场</b><span>2027 春夏赛季分站</span></div>
+          <div class="stat"><b>3600 位</b><span>累计报名选手</span></div>
+          <div class="stat"><b>48 吨</b><span>赛季消耗新鲜西瓜</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=900&q=70" alt="吃瓜比赛现场，选手们手持切好的西瓜片参加西瓜大赛" loading="eager" width="900" height="675">
+        <figcaption class="hero-badge">现场直击 · 吃瓜比拼主赛场</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="events">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">赛事日程</span>
+        <h2>吃瓜比赛 2027 赛事与活动方案</h2>
+        <p class="lead">吃瓜比赛按城市与场景划分为三个赛道：亲子家庭赛道、竞速吃瓜赛道、品鉴挑瓜赛道。每一站都会公布具体的西瓜大赛活动方案与现场动线，方便观众与选手提前安排。</p>
+      </div>
+      <div class="schedule">
+        <article class="event">
+          <div class="event-date">2027.05.16</div>
+          <div class="event-info">
+            <h3>杭州 · 运河亲子吃瓜大赛</h3>
+            <p>以家庭为单位报名，主打默契配合的吃瓜比拼，现场设挑瓜知识小课堂与亲子接力赛。</p>
+          </div>
+          <span class="status status-open">报名中</span>
+        </article>
+        <article class="event">
+          <div class="event-date">2027.06.20</div>
+          <div class="event-info">
+            <h3>成都 · 社区西瓜大赛夜场</h3>
+            <p>傍晚开场，灯光下的吃瓜比赛更适合纳凉观赛，配套夜间市集与瓜雕展示。</p>
+          </div>
+          <span class="status status-open">报名中</span>
+        </article>
+        <article class="event">
+          <div class="event-date">2027.07.18</div>
+          <div class="event-info">
+            <h3>青岛 · 海滨吃瓜比拼挑战赛</h3>
+            <p>海边主赛场上演团体竞速，赛制强调配合与节奏控制，适合企业与社团组队参与。</p>
+          </div>
+          <span class="status status-soon">预告</span>
+        </article>
+        <article class="event">
+          <div class="event-date">2027.08.22</div>
+          <div class="event-info">
+            <h3>桂林 · 西瓜大赛总决赛</h3>
+            <p>各路分站优胜者同台，角逐年度吃瓜比赛总冠军，同时公布下一季活动方案。</p>
+          </div>
+          <span class="status status-soon">预告</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="rules" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">比拼规则</span>
+        <h2>西瓜大赛怎么比：三条清晰的吃瓜比拼规则</h2>
+        <p class="lead">为了让吃瓜比赛既有趣又安全，所有场次统一采用以下规则与评分方式，选手报名后可先阅读一遍。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="card-tag">规则 01</span>
+          <h3>速度与干净度并重</h3>
+          <p>竞速吃瓜赛道以规定份量的西瓜片为任务，评委同时记录完成时间与台面整洁度，单纯求快而遗落果瓤会被扣分。</p>
+        </article>
+        <article class="card">
+          <span class="card-tag">规则 02</span>
+          <h3>挑瓜环节独立计分</h3>
+          <p>品鉴挑瓜赛道要求选手在限定时间内，通过敲击声、瓜蒂与纹路判断成熟度，选中的西瓜切开后由评委现场核验。</p>
+        </article>
+        <article class="card">
+          <span class="card-tag">规则 03</span>
+          <h3>安全线全程有效</h3>
+          <p>吃瓜比赛现场设有明确的停止示意，任何身体不适只需举手即可终止比赛，不影响成绩记录，也不会影响后续场次报名。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="highlights">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">精彩瞬间</span>
+        <h2>吃瓜比赛与西瓜大赛现场盘点</h2>
+        <p class="lead">从最初的社区活动到跨城市分站，吃瓜比赛积累了许多值得回味的画面。以下内容按时间推进，记录了吃瓜比拼中最常被提起的片段。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>一声脆响定胜负</h3>
+          <p>2026 年杭州分站的挑瓜赛场上，一位选手凭三下敲击就锁定了全场最甜的瓜，切开后糖心饱满，成为当季西瓜大赛最受称赞的一次判断。</p>
+        </article>
+        <article class="card">
+          <h3>亲子接力让人记住的默契</h3>
+          <p>在亲子赛道，吃瓜比拼的看点不在速度，而在于家长与孩子分工配合的动作。有家庭把取瓜、传瓜、吃瓜拆成三步，最终在同年龄组中取得领先。</p>
+        </article>
+        <article class="card">
+          <h3>夜场灯光下的吃瓜比赛</h3>
+          <p>成都夜场把主赛场设在社区广场中央，观众围坐四散，选手每完成一轮都会引来欢呼，让普通的夏日夜晚多了几分节庆感。</p>
+        </article>
+        <article class="card">
+          <h3>赛场之后的小课堂</h3>
+          <p>每场比赛结束后，主持人会用十分钟讲解挑瓜与存放的小常识，不少观众表示，听完讲解再回家挑瓜，命中率明显提高。</p>
+        </article>
+      </div>
+      <div class="notice" style="margin-top:1.6rem">
+        <span aria-hidden="true" style="font-size:1.4rem">🍉</span>
+        <p><strong>观赛提示：</strong>所有吃瓜比赛场次均向公众开放观赛区，建议提前半小时到场。现场提供洗手点与垃圾分类桶，选手与观众请按指引通行，避免在主赛场通道停留拍照。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="voices" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">选手声音</span>
+        <h2>参加过西瓜大赛的人怎么说</h2>
+        <p class="lead">以下是吃瓜比赛选手与观众留下的感受，点击“赞”可以查看实时数字变化。</p>
+      </div>
+      <div id="commentList">
+        <article class="comment">
+          <p>“第一次参加吃瓜比拼，本以为只是图个热闹，结果被挑瓜环节吸引了。评委讲得细，回家真的用上了。”</p>
+          <div class="comment-foot">
+            <span>小林 · 杭州亲子赛道</span>
+            <button class="like-btn" data-count="36">👍 赞 <span class="num">36</span></button>
+          </div>
+        </article>
+        <article class="comment">
+          <p>“成都夜场的氛围特别轻松，坐在广场上看西瓜大赛，比刷手机有趣多了。明年还想带着同事一起报名。”</p>
+          <div class="comment-foot">
+            <span>阿泽 · 成都夜场观众</span>
+            <button class="like-btn" data-count="52">👍 赞 <span class="num">52</span></button>
+          </div>
+        </article>
+        <article class="comment">
+          <p>“规则讲得清楚，安全线也明确，带孩子来参赛不担心。吃瓜比赛比想象中更有秩序，也更考验配合。”</p>
+          <div class="comment-foot">
+            <span>王女士 · 参赛家长</span>
+            <button class="like-btn" data-count="27">👍 赞 <span class="num">27</span></button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container" style="max-width:820px">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于吃瓜比赛的常见疑问</h2>
+        <p class="lead">报名、赛制与观赛的疑问都可以在这里找到答案，点击问题即可展开。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">报名吃瓜比赛需要什么条件？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>报名面向所有年满 6 周岁的爱好者，未成年人需由监护人陪同参加。竞速吃瓜赛道建议参赛者身体健康、无相关忌口，具体以报名页提示为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">西瓜大赛的评分会不会有争议？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>竞速与品鉴两条赛道均采用公开打分，成绩当场记录并由两位评委复核。选手若对结果有疑问，可在赛后十分钟内向现场记录台申请查看原始记录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">不参赛可以现场观看吗？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可以。所有分站均设置观赛区，观众无需报名。不过座位有限，建议提前到达，并遵守现场指引，不要进入主赛场通道。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">团体如何报名吃瓜比拼？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>企业、社团与社区团体可联系活动组提交团体意向，每队建议 4 至 6 人。团体报名会优先安排同组出赛，便于配合与助威。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">吃瓜比赛现场会提供西瓜吗？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>会。比赛所需的西瓜由主赛场统一提供，并按份量切好分发。选手无需自带西瓜，但可以准备自己的小毛巾与饮用水。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>吃瓜比赛</h3>
+        <p>吃瓜比赛是面向公众的夏日赛事品牌，长期组织西瓜大赛、吃瓜比拼与挑瓜知识活动。我们相信，一场轻松的夏日比赛，能让邻里之间多一点交流。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <p><a href="#events">赛事日程</a><br><a href="#rules">比拼规则</a><br><a href="#highlights">精彩瞬间</a><br><a href="#faq">常见问题</a></p>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <p>个人报名、团体组队、志愿者与观赛均可参与。活动时间请以各分站公告为准，遇天气变化将另行通知。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2027 吃瓜比赛 · 保留所有权利</span>
+      <span>活动公告更新时间：2027 年 4 月</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var isOpen = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  // 点赞数字变化
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? base + 1 : base;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 导航激活态
+  var links = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = '#' + en.target.id;
+          links.forEach(function(a){
+            a.classList.toggle('is-active', a.getAttribute('href') === id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"吃瓜比赛",
+  "url":"https://www.chiguabisai.example/",
+  "description":"吃瓜比赛官方网站，提供夏日吃瓜大赛报名、西瓜大赛活动方案、比拼规则与现场攻略。",
+  "foundingDate":"2019",
+  "areaServed":"中国",
+  "knowsAbout":["吃瓜比赛","夏日吃瓜大赛","西瓜大赛","吃瓜比拼"],
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"赛事咨询",
+    "availableLanguage":"zh-CN"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"吃瓜比赛",
+  "url":"https://www.chiguabisai.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.chiguabisai.example/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
